@@ -1,0 +1,12 @@
+{
+  "appId": "com.veritrust.app",
+  "appName": "VeriTrust",
+  "webDir": "../frontend",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "app.veritrust.local"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

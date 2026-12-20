@@ -1,0 +1,18 @@
+{
+  "name": "veritrust-mobile",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Android wrapper for the VeriTrust web application",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "run": "npx cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

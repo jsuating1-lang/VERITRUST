@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "VeriTrust Link Scanner",
+  "version": "1.0.0",
+  "description": "Scan the active tab URL for phishing patterns using VeriTrust.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

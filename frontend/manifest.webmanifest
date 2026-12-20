@@ -1,0 +1,14 @@
+{
+  "name": "VeriTrust Scam & Media Verifier",
+  "short_name": "VeriTrust",
+  "description": "Verify suspicious links, SMS messages, and digital media.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

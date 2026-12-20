@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VeriTrust</string>
+    <string name="title_activity_main">VeriTrust</string>
+    <string name="package_name">com.veritrust.app</string>
+    <string name="custom_url_scheme">com.veritrust.app</string>
+</resources>

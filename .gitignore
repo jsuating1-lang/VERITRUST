@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+venv/
+backend/ml_models/*
+backend/veritrust_history.db
+node_modules/
+mobile/node_modules/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+*.apk
+*.aab
+.codeindexer_cache/
+.idea/
+**/.idea/
