@@ -1,0 +1,8 @@
+{
+  "name": "veritrust-frontend",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 5501",
+    "build": "node -e \"console.log('VeriTrust static frontend: no build step required')\""
+  }
+}

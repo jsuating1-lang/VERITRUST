@@ -1,9 +1,14 @@
 import json
+import os
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-DB_PATH = Path(__file__).resolve().parent.parent.parent / "veritrust_history.db"
+DB_PATH = (
+    Path(os.getenv("VERITRUST_DB_PATH", "/tmp/veritrust_history.db"))
+    if os.getenv("VERCEL")
+    else Path(__file__).resolve().parent.parent.parent / "veritrust_history.db"
+)
 
 
 def init_db() -> None:
